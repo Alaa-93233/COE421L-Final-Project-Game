@@ -1,4 +1,4 @@
-# GameHQ Multi-Game System
+# All-In-One Game
 
 This repository contains:
 - The Java Code
